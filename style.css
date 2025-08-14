@@ -1,0 +1,48 @@
+a {
+  color: #606060;
+}
+.logo {
+  width: 50px;
+}
+.video-card img {
+  border-radius: 10px;
+}
+.video-title {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.2rem;
+}
+.video-meta {
+  font-size: 0.85rem;
+  color: #606060;
+}
+#pad {
+  padding: 0;
+}
+.account-profile {
+  width: 40px;
+  height: 40px;
+}
+.two-line {
+  display: -webkit-box;
+  /* -webkit-line-clamp: 2; */
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.one-line {
+  display: -webkit-box;
+  /* -webkit-line-clamp: 2; */
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.marin-zero {
+  margin-bottom: 0 !important;
+}
+
+p {
+  margin: 0;
+}
